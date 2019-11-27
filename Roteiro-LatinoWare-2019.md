@@ -2,6 +2,8 @@
 
 Siga este passo a passo para ter construir seu **chatbot** :robot:
 
+### Criando seu ChatBot
+
 1. Faça um `Fork` do projeto em sua organização ou conta no `GitHub`
 
 ![fork](images/fork.png)
@@ -38,3 +40,15 @@ sudo make first-run
 ![first-run](images/first-run.png)
 ![webchat](images/webchat.png)
 ![webchat2](images/webchat2.png)
+
+Ótimo! agora você tem **seu** chatbot configurado e pronto para ser editado!
+
+### Customizando seu ChatBot
+
+### Evoluindo seu ChatBot
+
+### Colocando seu ChatBot em Produção
+
+### Analisando seu ChatBot
+
+### Contribuindo para o Boilerplate
