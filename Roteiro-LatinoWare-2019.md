@@ -9,4 +9,32 @@ Siga este passo a passo para ter construir seu **chatbot** :robot:
 ![fork3](images/fork3.png)
 ![fork4](images/fork4.png)
 
-2. 
+1. Renomeeie o projeto com o nome desejado:
+
+
+![rename](images/rename.png)
+
+1. Clone o projeto em uma pasta desejada:
+
+```sh
+git clone https://github.com/<seu_usuario>/<seu_projeto>
+```
+
+![clone](images/clone.png)
+
+
+1. Acesse a pasta do projeto:
+
+```sh
+cd <pasta_do_projeto>
+```
+
+1. Execute o comando abaixo para construir todos os `containers`, `treinar` e  `executar` seu navegador com o bot no ar.
+
+```sh
+sudo make first-run
+```
+
+![first-run](images/first-run.png)
+![webchat](images/webchat.png)
+![webchat2](images/webchat2.png)
