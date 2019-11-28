@@ -45,7 +45,54 @@ sudo make first-run
 
 ### Customizando seu ChatBot
 
+1. Defina um tema que queira que seu chatbot seja capaz de falar.
+
+1. Defina o nome, persona e o que mais quiser sobre o seu chatbot.
+
+1. Na pasta `bot/` está todos os dados referentes ao chatbot Rasa.
+
+![bot](images/bot.png)
+
+1. Para atualizar o conteúdo bot seu `chatbot` crie intenções no arquivo `bot/data/nlu.md`
+
+1. Atualize as `intents` criadas no arquivo `bot/domain.yml`
+
+1. Adicione exemplos de conversa com as intenções novas no arquivo `bot/data/stories.md`
+
+1. Atualize as `utters` criadas no arquivo `bot/domain.yml`
+
+1. Treine novamente seu chatbot
+
+```sh
+make train
+```
+
+1. Converse com ele no shell
+
+```sh
+make run-shell
+```
+
 ### Evoluindo seu ChatBot
+
+1. Caso você tenha algum problema durante a atualização do conteúdo do seu chatbot, verifique se todos os arquivos estão corretos:
+
+```sh
+make validate
+```
+
+1. Use o seguinte comando para construir o container de `jupyter-notebooks`
+
+```sh
+make run-notebooks
+```
+
+1. Execute os `jupyter-notebooks` para validar suas `intents`
+
+1. Execute os `jupyter-notebooks` para validar suas `stories`
+
+
+Nos notebooks você encontrará toda a documentação para gerar e interpretar dados referentes a evolução do seu chatbot
 
 ### Colocando seu ChatBot em Produção
 
