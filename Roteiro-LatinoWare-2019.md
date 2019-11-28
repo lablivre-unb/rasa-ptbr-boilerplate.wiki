@@ -92,10 +92,18 @@ make run-notebooks
 1. Execute os `jupyter-notebooks` para validar suas `stories`
 
 
-Nos notebooks você encontrará toda a documentação para gerar e interpretar dados referentes a evolução do seu chatbot
+Nos notebooks você encontrará toda a documentação para gerar e interpretar dados referentes a evolução do seu chatbot.
 
 ### Colocando seu ChatBot em Produção
 
 ### Analisando seu ChatBot
+
+1. Construa todos os containers de `analytics`
+
+```
+make build-analytics
+```
+
+1. Analise os dados mostrados no `Kibana`
 
 ### Contribuindo para o Boilerplate
