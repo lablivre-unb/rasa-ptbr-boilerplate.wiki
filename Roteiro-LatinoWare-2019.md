@@ -87,6 +87,10 @@ make validate
 make run-notebooks
 ```
 
+![jupyter](images/jupyter.png)
+![jupyter2](images/jupyter2.png)
+![jupyter3](images/jupyter3.png)
+
 1. Execute os `jupyter-notebooks` para validar suas `intents`
 
 1. Execute os `jupyter-notebooks` para validar suas `stories`
@@ -103,6 +107,9 @@ Nos notebooks você encontrará toda a documentação para gerar e interpretar d
 ```
 make build-analytics
 ```
+
+![waitkibana1](images/waitkibana1.png)
+![waitkibana2](images/waitkibana2.png)
 
 1. Analise os dados mostrados no `Kibana`
 
