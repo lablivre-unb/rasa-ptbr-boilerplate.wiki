@@ -1,4 +1,4 @@
-# Mini Curso LatinaWare 2019
+# Mini Curso LatinoWare 2019
 
 Siga este passo a passo para ter construir seu **chatbot** :robot:
 
